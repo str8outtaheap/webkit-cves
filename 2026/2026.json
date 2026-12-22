@@ -1,5 +1,1223 @@
 [
   {
+    "id": "CVE-2026-145443",
+    "bugzilla": [
+      "336615"
+    ],
+    "impacts": [
+      "A website may be able to determine a user's IP address with Private Relay turned on"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3.1 and iPadOS 27.3.1",
+        "date": "2026-12-21",
+        "advisory": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "name": "Safari 27.3.1",
+        "date": "2026-12-21",
+        "advisory": "https://support.apple.com/en-us/150293"
+      },
+      {
+        "name": "macOS Golden Gate 27.3.1",
+        "date": "2026-12-21",
+        "advisory": "https://support.apple.com/en-us/150285"
+      },
+      {
+        "name": "visionOS 27.3.1",
+        "date": "2026-12-21",
+        "advisory": "https://support.apple.com/en-us/150292"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145424",
+    "bugzilla": [
+      "327580"
+    ],
+    "impacts": [
+      "A malicious website may exfiltrate data cross-origin"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/dce5d978c4f3d14be8bdddd6beb978f865554df7"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145416",
+    "bugzilla": [
+      "326965"
+    ],
+    "impacts": [
+      "Maliciously crafted web content may violate iframe sandboxing policy"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/0c97c86f7381ed88a5df7b336c5a301a10726680"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145410",
+    "bugzilla": [
+      "327526"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/149e85cfbde53383c4a1b1cc1ce84781d939d143"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145409",
+    "bugzilla": [
+      "333825"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145407",
+    "bugzilla": [
+      "327593"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/b91ba3526172b39423f282712e1ad3d9d1e82885"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145406",
+    "bugzilla": [
+      "329816"
+    ],
+    "impacts": [
+      "An app may be able to read sensitive location information"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/c33ed3e84f2aaf956499b6a5923bc2723fab3029"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145405",
+    "bugzilla": [
+      "327266"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/40cdc16ae280fb23946a773c09dba793ce314148"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145404",
+    "bugzilla": [
+      "327595"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/ac1cb949762e4676c8d78cc6001ade3918d9d677"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145397",
+    "bugzilla": [
+      "328215"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/27dc19db0c9f549fda2432eb8378296186f91701"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145377",
+    "bugzilla": [
+      "328382"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/3b17ced8bba3ed9139607aff096760c6d1f82723"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132528",
+    "bugzilla": [
+      "327865"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/8e8d0f676d949c1d5a855ca1b172b62127482211"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132525",
+    "bugzilla": [
+      "328360"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/555786fe4057281b2ebd168e65904c9d627ed396"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132522",
+    "bugzilla": [
+      "327879"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may result in the disclosure of process memory"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/ade2a76899141ddda4dd6b2ccec654c794043205"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132521",
+    "bugzilla": [
+      "333832"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132520",
+    "bugzilla": [
+      "326842"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/68179f8ecc5e3d7cefb19fcdf971fa0fd2519626"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132519",
+    "bugzilla": [
+      "328108"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/e018f67a7d8c2f65c7e128bfd28d7dcc5d5fcdc1"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132518",
+    "bugzilla": [
+      "327322"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/d58828788190c7a1b17cc8efe4b842da10d4dee0"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132517",
+    "bugzilla": [
+      "328019"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/f3acff8910f3931ccbf474d63ccf7b06b5f9648f"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132515",
+    "bugzilla": [
+      "328534"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/41076c071c734154801038fe2f606458cb3cba4a"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132514",
+    "bugzilla": [
+      "333796"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132512",
+    "bugzilla": [
+      "326635"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/2ee0ec7e067518be051b8031eea97b310dcc6e98"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132509",
+    "bugzilla": [
+      "327883"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/fe8d8f2e0321c0a4647ee3df969dbb67359bf9a0"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132505",
+    "bugzilla": [
+      "323154"
+    ],
+    "impacts": [
+      "A malicious website may exfiltrate data cross-origin"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "tvOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149524"
+      },
+      {
+        "name": "visionOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149526"
+      },
+      {
+        "name": "watchOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149525"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132500",
+    "bugzilla": [
+      "324848"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0008.html"
+    ],
+    "releases": [
+      {
+        "name": "tvOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149524"
+      },
+      {
+        "name": "visionOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149526"
+      },
+      {
+        "name": "watchOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149525"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132452",
+    "bugzilla": [
+      "327394"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may disclose sensitive user information"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/871511ae2a01fa5e23367362bfbb7bf9d7ef99c2"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132415",
+    "bugzilla": [
+      "333836"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132411",
+    "bugzilla": [
+      "326944"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to unexpected behavior"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/4e509132a85497f24b2ddd0c74c7230fb9cab828"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132408",
+    "bugzilla": [
+      "333829"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process crash"
+    ],
+    "itw": false,
+    "commits": [],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "tvOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150146"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      },
+      {
+        "name": "watchOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150147"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132406",
+    "bugzilla": [
+      "327884"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to memory corruption"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/a7a8e0c8420ba4f4cbab90da32d5445cdd5e3425"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 27.3 and iPadOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "name": "visionOS 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150148"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132361",
+    "bugzilla": [
+      "325964"
+    ],
+    "impacts": [
+      "An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/cb84cd178e61b042be71edf8aa063027112b1249"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "Safari 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150149"
+      },
+      {
+        "name": "macOS Golden Gate 27.3",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150143"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-113955",
+    "bugzilla": [
+      "242869"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may disclose sensitive user information"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/81d69724b4b62e74af261ba14614f097e97c34cd"
+    ],
+    "references": [],
+    "releases": [
+      {
+        "name": "iOS 26.7.2 and iPadOS 26.7.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149227"
+      }
+    ]
+  },
+  {
     "id": "CVE-2026-113952",
     "bugzilla": [
       "324004"
@@ -47,7 +1265,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/72aea328b2bdae0dc3ad4391c523dae90124f095"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0008.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -86,7 +1306,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -137,7 +1359,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/b691a36300db8aa72f5cac820720839ea782afac"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27.2 and iPadOS 27.2",
@@ -171,7 +1395,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27.2 and iPadOS 27.2",
@@ -192,6 +1418,49 @@
         "name": "visionOS 27.2",
         "date": "2026-10-26",
         "advisory": "https://support.apple.com/en-us/149526"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-112702",
+    "bugzilla": [
+      "323098"
+    ],
+    "impacts": [
+      "Processing maliciously crafted web content may lead to an unexpected process termination"
+    ],
+    "itw": false,
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/ff40757890d147cee35cb8e8151513b2ae770e96"
+    ],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0008.html"
+    ],
+    "releases": [
+      {
+        "name": "iOS 27.2 and iPadOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149230"
+      },
+      {
+        "name": "Safari 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149527"
+      },
+      {
+        "name": "macOS Golden Gate 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149521"
+      },
+      {
+        "name": "visionOS 27.2",
+        "date": "2026-10-26",
+        "advisory": "https://support.apple.com/en-us/149526"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
       }
     ]
   },
@@ -248,7 +1517,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/54c6c8c8bb2304befbb3d09771797654d8bce688"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0008.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -299,7 +1570,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/2c0289313661d61c6086d958f582c13d32ecf98a"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -338,7 +1611,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -379,7 +1654,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/85d3c9fb1ad40358bc2fafc12ba9fe797f9695c6"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -428,7 +1705,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -520,7 +1799,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/ce01aa0a89788f209880d978e46ebbfcd21bf51c"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -602,7 +1883,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/c76125e8c1c0629eabfdabeda700bc60be70d868"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27.2 and iPadOS 27.2",
@@ -684,7 +1967,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/f44edc4634c4db09e74b8579ffd6f35a8b9bc24b"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -736,7 +2021,9 @@
       "https://github.com/WebKit/WebKit/commit/19cf7bdcdf6ba5839a745d4c91461e6673cf4bdc",
       "https://github.com/WebKit/WebKit/commit/d91fef79d01acf96ea7994f671c5b6c224051b6d"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -777,7 +2064,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/8850e4d8f596c2618219901e8e5ece5e9a0727f0"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -819,7 +2108,9 @@
       "https://github.com/WebKit/WebKit/commit/33283a77e7c0ae9e1619db4b18f87690ebbf820e",
       "https://github.com/WebKit/WebKit/commit/333a0a32b7ad4134282f4671333f6b79f7538fb7"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -860,7 +2151,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/2e3ecba29ec9ce108128e094be61451fcb45e1ba"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -911,7 +2204,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/c088da5eaf9f29740e0c6968f86b527896b6cbe2"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -952,7 +2247,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/fe938b0a2301d3d3938b2f9f3c8cad60c7c2e1a6"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27.2 and iPadOS 27.2",
@@ -996,7 +2293,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1047,7 +2346,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/c9c443b2fe16019559179dd81e49a8d46e48edff"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1088,7 +2389,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/cb3acb5a2340f84fc601a9cdaa591f064217cbf2"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1137,7 +2440,9 @@
     ],
     "itw": false,
     "commits": [],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27.2 and iPadOS 27.2",
@@ -1183,7 +2488,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/c1b3dfb8050145b00f0b79a23cd3c230fdf330a6"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1224,7 +2531,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/8d7690313428622089078027c9a1b5058e2428b6"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1265,7 +2574,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/7f0d94c2726c9a81dbbb4ec97878445e71ee695b"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 26.7.2 and iPadOS 26.7.2",
@@ -1306,7 +2617,9 @@
     "commits": [
       "https://github.com/WebKit/WebKit/commit/af957bf20474d10f05178f7c72952bd9bed0260e"
     ],
-    "references": [],
+    "references": [
+      "https://webkitgtk.org/security/WSA-2026-0007.html"
+    ],
     "releases": [
       {
         "name": "iOS 27 and iPadOS 27",
@@ -1363,6 +2676,11 @@
         "name": "visionOS 27",
         "date": "2026-09-14",
         "advisory": "https://support.apple.com/en-us/149038"
+      },
+      {
+        "name": "iPadOS 26.7.4",
+        "date": "2026-12-14",
+        "advisory": "https://support.apple.com/en-us/150142"
       }
     ]
   },
