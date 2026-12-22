@@ -4227,7 +4227,9 @@
       "A malicious website may be able to silently hijack clipboard data"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/d8576e6cceeb0595321ad30fb85d0b861377ce9d"
+    ],
     "references": [],
     "releases": [
       {
@@ -4271,9 +4273,16 @@
       "Processing maliciously crafted web content may lead to an unexpected Safari crash"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/040ef6e21ffac03b6d6098e0e12354bdb5469ad1"
+    ],
     "references": [],
     "releases": [
+      {
+        "name": "iOS 26.5.2",
+        "date": "2026-06-29",
+        "advisory": "https://support.apple.com/en-us/127594"
+      },
       {
         "name": "iOS 18.7.10",
         "date": "2026-08-17",
@@ -4602,7 +4611,9 @@
       "Processing maliciously crafted web content may bypass Content Security Policy"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/933debd495d6ece891099cbe8e0f040afa5a4357"
+    ],
     "references": [],
     "releases": [
       {
@@ -4941,7 +4952,9 @@
       "Processing maliciously crafted web content may lead to an unexpected Safari crash"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/869d5c55313783da5714584b7db649435dbb16b0"
+    ],
     "references": [],
     "releases": [
       {
@@ -4989,7 +5002,9 @@
       "Processing maliciously crafted web content may lead to an unexpected process crash"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/cf2e67ecb9131bdf88bc8b2d347463010799bb7d"
+    ],
     "references": [
       "https://www.thezdi.com/blog/2026/5/12/the-apple-macos-security-update-review"
     ],
@@ -5361,7 +5376,9 @@
       "A maliciously crafted webpage may be able to fingerprint the user"
     ],
     "itw": false,
-    "commits": [],
+    "commits": [
+      "https://github.com/WebKit/WebKit/commit/dfe2e0efc818246695f6f3b0165e21970d4b40bb"
+    ],
     "references": [],
     "releases": [
       {
